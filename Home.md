@@ -1,0 +1,1 @@
+We are a big gloable furniture host-service company ,We are good at repairing home stuff,for example ,lights,TV sets,refrigerators,tolilets,computers,cups,kettles,desk,chair,,we have a big market worldwild,we have many clients ,we will try our best serve every client we meet, ficilitate your daily activities, hope you have a better life under our help and 24-online services
